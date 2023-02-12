@@ -1,4 +1,4 @@
-#### Usage
+## Usage
 
 In your module file:
 ```ini
