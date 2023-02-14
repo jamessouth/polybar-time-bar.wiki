@@ -1,5 +1,3 @@
-## Algorithmic
-
 ```bash
 #!/usr/bin/env bash
 

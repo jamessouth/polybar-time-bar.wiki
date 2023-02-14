@@ -1,5 +1,3 @@
-## Monochromatic
-
 ```bash
 #!/usr/bin/env bash
 
