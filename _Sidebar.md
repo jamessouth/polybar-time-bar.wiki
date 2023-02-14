@@ -3,3 +3,4 @@ Home
 * [Algorithmic](https://github.com/jamessouth/polybar-time-bar/wiki/Algorithmic)
 * [Custom](https://github.com/jamessouth/polybar-time-bar/wiki/Custom)
 * [Powerline](https://github.com/jamessouth/polybar-time-bar/wiki/Powerline)
+* [Time](https://github.com/jamessouth/polybar-time-bar/wiki/Time)

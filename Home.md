@@ -8,9 +8,13 @@ format = <label>
 label = %{T1}%output%
 ```
 The script is called with the number of characters (135) used to display the module. The formula for the optimal interval is:
-$$\textit{optimal interval} = \frac{\textit{module time span in seconds}}{\textit{characters in module} \times \textit{number of block characters}}$$
+```math
+\textit{optimal interval} = \frac{\textit{module time span in seconds}}{\textit{characters in module} \times \textit{number of block characters}}
+```
 A higher interval will skip over updates; a shorter interval will run too often, although some of these scripts do this for color effects. So for 1 day (86400 seconds) and using 8 block characters, we get:
-$$80 = \frac{86400}{135 \times 8}$$
+```math
+80 = \frac{86400}{135 \times 8}
+```
 The following table lists lengths in characters that have integer interval times when using 1 day and 8 block characters. Past 100, just flip the numbers around; e.g., a length of 150 would update every 72 seconds.
 
 |Characters|Interval|Characters|Interval|

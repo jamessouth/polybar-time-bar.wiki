@@ -24,13 +24,7 @@ printf '%s%*s' "$WHOLE" $SPACES ''
 ```
 [[https://github.com/jamessouth/polybar-time-bar/blob/master/pwrln.jpg|alt=powerline-style bar]]
 
-This example creates a powerline-style bar with some changes from the preceding scripts:
-* uses whole blocks and spaces only, no partial block
-* groups blocks with 5 blocks/1 color per hour, so it only has 24 colors and the module size is a multiple of 24 (120 = 5 x 24)
-* color array is hex colors that will be polybar-formatted in the script
-
-Without partial blocks, this script can update much less frequently:
-$$\textit{optimal interval in seconds} = 720 = \frac{86400}{120 \times 1}$$
-
-
-
+This example creates a powerline-style bar. It uses full blocks and spaces only, no partial blocks. It is called with a module length of 120 ($5 \times 24 = 120$) to print 4 blocks and 1 powerline character in 1 color per hour. The array has 24 hex colors that will be polybar-formatted in the script. By not using partial blocks, this script updates much less frequently:
+```math
+\textit{optimal interval in seconds} = 720 = \frac{86400}{120 \times 1}
+```
