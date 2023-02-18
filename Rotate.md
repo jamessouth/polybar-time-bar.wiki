@@ -23,10 +23,10 @@ printf '%s%b%*s' "$WHOLE" "$PORTION" $SPACES ''
 ```
 [[https://github.com/jamessouth/polybar-time-bar/blob/master/loop.webp|alt=moving colors]]
 
-This example animates the bar with just a few tweaks to the Custom script above:
-* To loop seamlessly, the colors in the array are taken from a continuous gradient, rather than one moving from one color to another
+This example animates the bar with a few tweaks to the Custom script:
+* To loop seamlessly, the colors in the array are taken from a continuous gradient, i.e., a full turn of the color wheel
 * In the `awk` command, we get the time in an additional format (%s)
 * We modulo that by the module size/length of the colors array (135)
-* We use that value (I) to augment the loop variable in indexing the array, modulo by the module size to loop around and prevent index out-of-range
+* We use that value (I) to augment the loop variable in indexing the array, then modulo by the module size to loop around and prevent index out-of-range
 * After the loop, we do the same one more time for the partial block character and print the result
 * This advances the color index of a given block every second, thereby rotating the colors through the bar
