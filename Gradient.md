@@ -20,6 +20,6 @@ for ((i=0; i<$W; i++)); do WHOLE+=${RAINB[$i]}█; done
 WHOLE+=${RAINB[$W]}
 printf '%s%b%*s' "$WHOLE" "$PORTION" $SPACES ''
 ```
-[[https://github.com/jamessouth/polybar-time-bar/blob/master/rnbw.webp|alt=rainbow gradient]]
+[[https://github.com/jamessouth/polybar-time-bar/blob/master/rnbw.gif|alt=rainbow gradient]]
 
 This example loops through an array of colors pre-formatted as polybar [format tags](https://github.com/polybar/polybar/wiki/Formatting#format-tags). The length of the array is equal to the number of characters used to display the bar. No color is applied to the spaces, therefore your polybar's background color will appear. Later in this wiki I will provide some methods for producing long lists of colors.

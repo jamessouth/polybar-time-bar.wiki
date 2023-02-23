@@ -62,7 +62,7 @@ Here are some other [ImageMagick](https://imagemagick.org/index.php) commands th
 
 * `mogrify -crop 200x20+300+748 ./image.jpg` will move right 300px, down 748px from the upper left corner of the image, then crop out a 200x20 strip and overwrite the original with it.
 
-* `import -window root -crop 800x20+17+300 image.webp` will move right 17, down 300 from the upper left corner of you screen, then screenshot a 800x20 strip and save it as `image.webp`.
+* `import -window root -crop 800x20+17+300 image.webp` will move right 17, down 300 from the upper left corner of your screen, then screenshot a 800x20 strip and save it as `image.webp`.
 <p>&nbsp;</p>
 
 ### Periods other than a day

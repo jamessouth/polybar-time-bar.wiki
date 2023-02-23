@@ -40,7 +40,7 @@ while true; do
   wait
 done
 ```
-[[https://github.com/jamessouth/polybar-time-bar/blob/master/countdown.webp|alt=progressing bar then flashing message]]
+[[https://github.com/jamessouth/polybar-time-bar/blob/master/countdown.gif|alt=progressing bar then flashing message]]
 
 This example shows another way to both calculate progress and execute the script. It is called with more arguments and `tail = true` in the module file:
 ```ini

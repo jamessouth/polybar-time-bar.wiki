@@ -12,6 +12,6 @@ SPACES=$(($1-$W-1))
 for ((i=0; i<$W; i++)); do WHOLE+=█; done
 printf '%s%b%*s' "$WHOLE" "$PORTION" $SPACES ''
 ```
-[[https://github.com/jamessouth/polybar-time-bar/blob/master/mono.webp|alt=solid red bar]]
+[[https://github.com/jamessouth/polybar-time-bar/blob/master/mono.gif|alt=solid red bar]]
 
 The color can be set by your polybar config in the normal way (`format-foreground`).
