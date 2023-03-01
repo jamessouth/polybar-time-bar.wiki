@@ -12,7 +12,7 @@ SPACES=$(($1-$W-1))
 for ((i=0; i<$W; i++)); do printf -v C '%%{F#a4%04x}' $(($i*49));WHOLE+=${C}█; done
 printf '%s%b%*s' "$WHOLE" "$PORTION" $SPACES ''
 ```
-[[https://github.com/jamessouth/polybar-time-bar/blob/master/algo.gif|alt=series of short similar gradients]]
+[[https://github.com/jamessouth/polybar-time-bar/blob/master/algorithmic.gif|alt=series of short similar gradients]]
 
 The rest of these scripts use polybar [format tags](https://github.com/polybar/polybar/wiki/Formatting#format-tags) to set background and foreground colors before each character. In the loop, the `printf` command takes the loop variable (`$i`) multiplied by an arbitrary value (`49`) and injects it as a hex value to create a color in the format tag, stored in the variable `C`. `C` is then concatenated to `WHOLE` before the block character, setting its color. The format tag `%%{F#a4%04x}` works like this:
 | | |

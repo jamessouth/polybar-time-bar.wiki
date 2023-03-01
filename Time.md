@@ -1,7 +1,7 @@
 You can combine a time display with this module:
 * Use the multiple-state functionality [shown here](https://github.com/polybar/polybar/wiki/Module:-script#examples) to send a signal to the script and change the display via mouse click
 
-* Create a separate, transparent-background polybar and superimpose it on the bar displaying this module &#8594; [[https://github.com/jamessouth/polybar-time-bar/blob/master/over.gif|alt=date and time with gradient background]]
+* Create a separate, transparent-background polybar and superimpose it on the bar displaying this module &#8594; [[https://github.com/jamessouth/polybar-time-bar/blob/master/time1.gif|alt=date and time with gradient background]]
 
 * Integrate the time into the output &#8628;
 ```bash
@@ -37,7 +37,7 @@ done
 WHOLE+=%{B-}
 printf '%s' "$WHOLE"
 ```
-[[https://github.com/jamessouth/polybar-time-bar/blob/master/integ.gif|alt=the time]] *Bar deliberately shortened to show characters in space area*
+[[https://github.com/jamessouth/polybar-time-bar/blob/master/time2.gif|alt=the time]] *Bar deliberately shortened to show characters in space area*
 
 This example also omits partial block characters and sets background and foreground colors, so the array has unformatted hex colors. Use an interval appropriate for your time format.
 

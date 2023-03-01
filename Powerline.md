@@ -22,7 +22,7 @@ done
 WHOLE+=%{F${PWR[($W-1)/5]}}%{B-}
 printf '%s%*s' "$WHOLE" $SPACES ''
 ```
-[[https://github.com/jamessouth/polybar-time-bar/blob/master/pwrln.gif|alt=powerline-style bar]]
+[[https://github.com/jamessouth/polybar-time-bar/blob/master/powerline.gif|alt=powerline-style bar]]
 
 This example creates a powerline-style bar. It uses full blocks and spaces only, no partial blocks. It is called with a module length of 120 ($5 \times 24 = 120$) to print 4 blocks and 1 powerline character in 1 color per hour. The array has 24 hex colors that will be polybar-formatted in the script. By not using partial blocks, this script updates much less frequently:
 ```math

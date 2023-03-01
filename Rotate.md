@@ -21,7 +21,7 @@ for ((i=0; i<$W; i++)); do WHOLE+=${RAIN2[($i+$I) % $1]}█; done
 WHOLE+=${RAIN2[($W+$I) % $1]}
 printf '%s%b%*s' "$WHOLE" "$PORTION" $SPACES ''
 ```
-[[https://github.com/jamessouth/polybar-time-bar/blob/master/loop.gif|alt=moving colors]]
+[[https://github.com/jamessouth/polybar-time-bar/blob/master/rotate.gif|alt=moving colors]]
 
 This example animates the bar with a few tweaks to the Gradient script:
 * To loop seamlessly, the colors in the array are taken from a continuous gradient, i.e., a full turn of the color wheel
