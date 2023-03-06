@@ -12,34 +12,34 @@ The script is called with the number of characters (135) used to display the mod
 ```math
 \textit{optimal interval} = \frac{\textit{module time span in seconds}}{\textit{characters in module} \times \textit{number of block characters}}
 ```
-A higher interval will skip over updates; a shorter interval will run too often, although some of these scripts do this for color effects. So for 1 day (86400 seconds) and using 8 block characters, we get:
+A higher interval will skip over updates; a shorter interval will run too often, although some of these scripts are animated with 1 second intervals. So for 1 day (86400 seconds) and using 8 block characters, we get:
 ```math
 80 = \frac{86400}{135 \times 8}
 ```
-The following table lists lengths in characters that have integer interval times when using 1 day and 8 block characters. Past 100, just flip the numbers around; e.g., a length of 150 would update every 72 seconds.
+The following table lists lengths in characters that have integer interval times when using 1 day and 8 block characters:
 
-|Characters|Interval|Characters|Interval|
-|:-:|:-:|:-:|:-:|
-|10|1080|40|270|
-|12|900|45|240|
-|15|720|48|225|
-|16|675|50|216|
-|18|600|54|200|
-|20|540|60|180|
-|24|450|72|150|
-|25|432|75|144|
-|27|400|80|135|
-|30|360|90|120|
-|36|300|100|108|
+|Characters|Interval|Characters|Interval|Characters|Interval|Characters|Interval|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|10|1080|40|270|108|100|300|36|
+|12|900|45|240|120|90|360|30|
+|15|720|48|225|135|80|400|27|
+|16|675|50|216|144|75|432|25|
+|18|600|54|200|150|72|450|24|
+|20|540|60|180|180|60|540|20|
+|24|450|72|150|200|54|600|18|
+|25|432|75|144|216|50|675|16|
+|27|400|80|135|225|48|720|15|
+|30|360|90|120|240|45|900|12|
+|36|300|100|108|270|40|1080|10|
 <p>&nbsp;</p>
 
 ### Creating arrays of colors
-There are a lot of color/gradient/CSS tools available but they don't generate lists of 100+ colors, so you would probably have to modify their code in order to use their color interpolation algorithms for this purpose. [This tool](https://medialab.github.io/iwanthue/) is the only one I have found that is ready to use. It generates long lists of hex colors and you can sort the colors by properties such as hue and chroma. I have gone up to 300 colors with 'hard' mode. Note that some settings will throw a silent error, so check the console if you think it didn't work.
+There are a lot of color/gradient/CSS tools available but they don't generate lists of 100+ colors, so you would probably have to modify their code in order to use their color interpolation algorithms for this purpose. [This tool](https://medialab.github.io/iwanthue/) is the only one I have found that is ready to use. It generates long lists of hex colors and you can sort the colors by properties such as hue and chroma. I have tried it with up to 300 colors with 'hard' mode and produced a list quickly. Note that some settings combinations will throw a silent error, so check the console if you think it didn't work.
 
 What I have done so far to generate gradient arrays is more manual but works very well:
 1. Find or generate a gradient image online.
 2. Download or screenshot it.
-3. Cut, modify, and/or scale its dimensions to have a `width` equal to the number of characters you are using for this module.
+3. Cut, modify, and/or scale its dimensions to have a `width` in pixels equal to the number of characters you are using for this module.
 4. Run the `getColors` program on the image to get the colors printed out in a ready-to-copy format. Run `getColors -h` for usage. The source code is in the [gradient folder](/gradient/).
 
 And since I wrote `getColors`, I discovered that calling `identify` (part of the `imageMagick` suite) with the `-verbose` flag will output histogram data of the colors in the image. The colors can then be isolated by running the output through `awk`. The image can be subset with the `-crop` flag to analyze just a thin strip. So a command like this:
@@ -69,8 +69,10 @@ Here are some other [ImageMagick](https://imagemagick.org/index.php) commands th
 Changing the time period covered by the bar is simple:
 * Change the [strftime](https://man7.org/linux/man-pages/man3/strftime.3.html) format
 * The time fields are separated and split by colon (:), so add them if needed
-* Recalculate the portion of the period that has passed (`f`) using the elements of the `a` array
+* Recalculate the portion of the period that has passed (`f`) using the elements of the `a` array created by splitting the time format
 * Update the interval in your module file, if needed
+
+[[https://github.com/jamessouth/polybar-time-bar/blob/master/home.gif|alt=bash code]]
 
 Some examples (intervals based on 135 module size and 8 partial blocks):
 |Period|Format|Calculation|Interval|
