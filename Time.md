@@ -7,7 +7,7 @@ You can combine a time display with this module:
 ```bash
 #!/usr/bin/env bash
 
-declare -a GR=(
+declare -a COLORS=(
 "#268bd2"
 "#278ad2"
 ...132 omitted...
@@ -31,8 +31,8 @@ for ((i=0; i<$1; i++)); do
   elif [[ $i -ge $FIRSTSPACE ]];
     then WHOLE+=%{B-} ;# ⬅ insert no-break space (U+00A0) at end
   elif [[ $i -lt $FIRSTSPACE && $i -ge $BEG && $i -lt $(($BEG + $LEN)) ]];
-    then WHOLE+=%{B${GR[$i]}}%{F$DARK}${DT:$(($i-$BEG)):1}
-  else WHOLE+=%{B${GR[$i]}} ;# ⬅ insert no-break space (U+00A0) at end
+    then WHOLE+=%{B${COLORS[$i]}}%{F$DARK}${DT:$(($i-$BEG)):1}
+  else WHOLE+=%{B${COLORS[$i]}} ;# ⬅ insert no-break space (U+00A0) at end
   fi
 done
 WHOLE+=%{B-}

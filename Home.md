@@ -34,7 +34,7 @@ The following table lists lengths in characters that have integer interval times
 <p>&nbsp;</p>
 
 ### Creating arrays of colors
-There are a lot of color/gradient/CSS tools available but they don't generate lists of 100+ colors, so you would probably have to modify their code in order to use their color interpolation algorithms for this purpose. [This tool](https://medialab.github.io/iwanthue/) is the only one I have found that is ready to use. It generates long lists of hex colors and you can sort the colors by properties such as hue and chroma. I have tried it with up to 300 colors with 'hard' mode and produced a list quickly. Note that some settings combinations will throw a silent error, so check the console if you think it didn't work.
+There are a lot of color/gradient/CSS tools available but they don't generate lists of 100+ colors, so you would probably have to modify their code in order to use their color interpolation algorithms for this purpose. [This tool](https://medialab.github.io/iwanthue/) is the only one I have found that is ready to use. It generates long lists of hex colors and you can sort the colors by properties such as hue and chroma. Note that some settings combinations will throw a silent error, so check the console if you think it didn't work. Enabling 'hard' mode seems to help.
 
 What I have done so far to generate gradient arrays is more manual but works very well:
 1. Find or generate a gradient image online.

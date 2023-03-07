@@ -1,7 +1,7 @@
 ```bash
 #!/usr/bin/env bash
 
-declare -a GR=(
+declare -a COLORS=(
 "#268bd2"
 "#278ad2"
 ...132 omitted...
@@ -25,8 +25,8 @@ for ((i=0; i<$1; i++)); do
   elif [[ $i -ge $FIRSTSPACE ]];
     then WHOLE+=%{B-} ;# ⬅ insert no-break space (U+00A0) at end
   elif [[ $i -lt $FIRSTSPACE && $i -ge $I && $i -lt $(($I + $LEN)) ]];
-    then WHOLE+=%{B${GR[$i]}}%{F$DARK}${DT:$(($i-$I)):1}
-  else WHOLE+=%{B${GR[$i]}} ;# ⬅ insert no-break space (U+00A0) at end
+    then WHOLE+=%{B${COLORS[$i]}}%{F$DARK}${DT:$(($i-$I)):1}
+  else WHOLE+=%{B${COLORS[$i]}} ;# ⬅ insert no-break space (U+00A0) at end
   fi
 done
 WHOLE+=%{B-}
@@ -34,4 +34,4 @@ printf '%s' "$WHOLE"
 ```
 [[https://github.com/jamessouth/polybar-time-bar/blob/master/scroll.gif|alt=the time scrolling left to right]]
 
-This example combines elements of the Time and Rotate scripts to scroll a time format (or any message) across the module area, like you might see on a marquee or electronic sign. 
+This example combines elements of the Time and Rotate scripts to scroll a time format (or any message) across the module area. 

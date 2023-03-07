@@ -1,7 +1,7 @@
 ```bash
 #!/usr/bin/env bash
 
-declare -a RAINB=(
+declare -a COLORS=(
 "%{F#ff0000}"
 "%{F#ff0200}"
 ...132 omitted...
@@ -16,8 +16,8 @@ P=${flds[1]}
 EIGHTH=$((10#$P*8/1000000))
 SPACES=$(($1-$W-1))
 (($EIGHTH)) && printf -v PORTION '\\U258%X' $((16 - $EIGHTH)) || PORTION=" "
-for ((i=0; i<$W; i++)); do WHOLE+=${RAINB[$i]}█; done
-WHOLE+=${RAINB[$W]}
+for ((i=0; i<$W; i++)); do WHOLE+=${COLORS[$i]}█; done
+WHOLE+=${COLORS[$W]}
 printf '%s%b%*s' "$WHOLE" "$PORTION" $SPACES ''
 ```
 [[https://github.com/jamessouth/polybar-time-bar/blob/master/gradient.gif|alt=rainbow gradient]]

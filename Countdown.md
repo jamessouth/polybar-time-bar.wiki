@@ -1,7 +1,7 @@
 ```bash
 #!/usr/bin/env bash
 
-declare -a RAINB=(
+declare -a COLORS=(
 ...array of colors...
 )
 
@@ -20,8 +20,8 @@ while true; do
     EIGHTH=$((10#$P*8/1000000))
     SPACES=$(($1-$W-1))
     (($EIGHTH)) && printf -v PORTION '\\U258%X' $((16 - $EIGHTH)) || PORTION=" "
-    for ((i=0; i<$W; i++)); do WHOLE+=${RAINB[$i]}█; done
-    WHOLE+=${RAINB[$W]}
+    for ((i=0; i<$W; i++)); do WHOLE+=${COLORS[$i]}█; done
+    WHOLE+=${COLORS[$W]}
     printf '%s%b%*s\n' "$WHOLE" "$PORTION" $SPACES ''
     WHOLE=""
   else

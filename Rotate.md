@@ -1,7 +1,7 @@
 ```bash
 #!/usr/bin/env bash
 
-declare -a RAIN2=(
+declare -a COLORS=(
 "%{F#00fff9}"
 "%{F#00fff0}"
 ...132 omitted...
@@ -17,8 +17,8 @@ I=${flds[2]}
 EIGHTH=$((10#$P*8/1000000))
 SPACES=$(($1-$W-1))
 (($EIGHTH)) && printf -v PORTION '\\U258%X' $((16 - $EIGHTH)) || PORTION=" "
-for ((i=0; i<$W; i++)); do WHOLE+=${RAIN2[($i+$I) % $1]}█; done
-WHOLE+=${RAIN2[($W+$I) % $1]}
+for ((i=0; i<$W; i++)); do WHOLE+=${COLORS[($i+$I) % $1]}█; done
+WHOLE+=${COLORS[($W+$I) % $1]}
 printf '%s%b%*s' "$WHOLE" "$PORTION" $SPACES ''
 ```
 [[https://github.com/jamessouth/polybar-time-bar/blob/master/rotate.gif|alt=moving colors]]

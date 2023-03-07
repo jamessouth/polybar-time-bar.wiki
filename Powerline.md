@@ -1,7 +1,7 @@
 ```bash
 #!/usr/bin/env bash
 
-declare -a PWR=(
+declare -a COLORS=(
 "#ff0e00"
 "#ff2e00"
 ...21 omitted...
@@ -15,11 +15,11 @@ W=${flds[0]}
 SPACES=$(($1-$W))
 for ((i=0; i<$W-1; i++)); do
   if [[ $((($i+1) % 5)) -eq 0 ]];
-  then WHOLE+=%{B${PWR[($i/5)+1]}}
-    else WHOLE+=%{F${PWR[$i/5]}}█;
+  then WHOLE+=%{B${COLORS[($i/5)+1]}}
+    else WHOLE+=%{F${COLORS[$i/5]}}█;
   fi
 done
-WHOLE+=%{F${PWR[($W-1)/5]}}%{B-}
+WHOLE+=%{F${COLORS[($W-1)/5]}}%{B-}
 printf '%s%*s' "$WHOLE" $SPACES ''
 ```
 [[https://github.com/jamessouth/polybar-time-bar/blob/master/powerline.gif|alt=powerline-style bar]]
