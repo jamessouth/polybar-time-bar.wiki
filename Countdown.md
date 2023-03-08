@@ -2,7 +2,9 @@
 #!/usr/bin/env bash
 
 declare -a COLORS=(
+"%{F#ad1db2}"
 ...array of colors...
+"%{F#a018bc}"
 )
 
 FUT=$(date -d "$2" +%s)
