@@ -3,7 +3,8 @@ In your module file:
 ```ini
 [module/timebar]
 type = custom/script
-exec = bash ~/.config/polybar/timebar.sh 135
+;exec = bash path/to/timebar/scripts/[ScriptName].sh [module size]
+exec = bash ~/.config/polybar/timebar/Algorithmic.sh 135
 interval = 80
 format = <label>
 label = %{T1}%output%

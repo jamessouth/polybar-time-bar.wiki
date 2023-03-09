@@ -34,4 +34,4 @@ printf '%s' "$WHOLE"
 ```
 [[https://github.com/jamessouth/polybar-time-bar/blob/master/scroll.gif|alt=the time scrolling left to right]]
 
-This example combines elements of the Time and Rotate scripts to scroll a time format (or any message) across the module area. 
+This example combines elements of the Time and Rotate scripts to scroll a time format (or any message) across the module area. You may also need to enter the no-break spaces manually.

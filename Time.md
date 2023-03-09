@@ -40,7 +40,7 @@ printf '%s' "$WHOLE"
 ```
 [[https://github.com/jamessouth/polybar-time-bar/blob/master/time2.gif|alt=the time]] *Bar deliberately shortened to show characters in space area*
 
-This example also omits partial block characters and sets background and foreground colors, so the array has unformatted hex colors. Use an interval appropriate for your time format. Note that if you copy and paste this code, the no-break spaces may not appear properly and you will need to enter them.
+This example also omits partial block characters and sets background and foreground colors, so the array has unformatted hex colors. Use an interval appropriate for your time format. Note that you may need to enter the no-break spaces manually.
 
 How it works:
 * gets the time in a [strftime](https://man7.org/linux/man-pages/man3/strftime.3.html) format
